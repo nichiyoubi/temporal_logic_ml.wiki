@@ -18,3 +18,8 @@ Welcome to the temporal_logic_ml wiki!
 
 「パターン認識と機械学習の学習」
 https://github.com/herumi/prml
+
+情報理論、Bayes統計の基礎の確認に。（PDFが公開されています）
+
+"Information Theory, Inference, and Learning Algorithms" (David Mackay)
+http://www.inference.phy.cam.ac.uk/itprnn/book.html
