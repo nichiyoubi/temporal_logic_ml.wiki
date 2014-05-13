@@ -3,8 +3,6 @@ Welcome to the temporal_logic_ml wiki!
 機械学習勉強会のページです。
 
 # 教科書
-教科書は以下を検討中です。
-
 **「CM.ビショップ, "パターン認識と機械学習"(上下巻), 丸善出版」**
 
 ![](http://ecx.images-amazon.com/images/I/41O0QFyTHJL._BO2,204,203,200_PIsitb-sticker-arrow-click,TopRight,35,-76_AA300_SH20_OU09_.jpg)
