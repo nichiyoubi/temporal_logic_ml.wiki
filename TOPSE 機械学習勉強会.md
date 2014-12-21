@@ -59,5 +59,12 @@ Welcome to the temporal_logic_ml wiki!
 徳本さん紹介の参考資料です。GitHub上に資料がのっています。
 
 * 「パターン認識と機械学習の学習」 https://github.com/herumi/prml 情報理論、Bayes統計の基礎の確認に。PDFが公開されています。[市販本](http://www.amazon.co.jp/%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3%E8%AA%8D%E8%AD%98%E3%81%A8%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92%E3%81%AE%E5%AD%A6%E7%BF%92%E2%80%95%E3%83%99%E3%82%A4%E3%82%BA%E7%90%86%E8%AB%96%E3%81%AB%E6%8C%AB%E6%8A%98%E3%81%97%E3%81%AA%E3%81%84%E3%81%9F%E3%82%81%E3%81%AE%E6%95%B0%E5%AD%A6-%E5%85%89%E6%88%90-%E6%BB%8B%E7%94%9F/dp/4873101662)では，第1章と第11章が追加されています．
-* "Information Theory, Inference, and Learning Algorithms" (David Mackay) http://www.inference.phy.cam.ac.uk/itprnn/book.html
 * 著者のサイトにある[PRMLのサポートページ](http://research.microsoft.com/en-us/um/people/cmbishop/prml/)には，図表のファイル，1,2,3,8章のスライド，「WWW」マーク付きの演習問題の解答，等があります．
+
+
+中井が参考にしている本です。
+* [Information Theory, Inference, and Learning Algorithms (David Mackay)](http://www.inference.phy.cam.ac.uk/itprnn/book.html)
+情報エントロピーとか基礎概念の勉強用
+
+* [戦略的データサイエンス入門――ビジネスに活かすコンセプトとテクニック](http://www.oreilly.co.jp/books/9784873116853/)
+機械学習の手法の概念（その手法にはどんな意味があるのか）が理解できます。
