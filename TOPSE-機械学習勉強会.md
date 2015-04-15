@@ -67,3 +67,6 @@ Welcome to the temporal_logic_ml wiki!
 
 * [戦略的データサイエンス入門――ビジネスに活かすコンセプトとテクニック](http://www.oreilly.co.jp/books/9784873116853/)
 機械学習の手法の概念（その手法にはどんな意味があるのか）が理解できます。
+
+中井さんのBlogです。
+* [めもめも](http://enakai00.hatenablog.com/)
